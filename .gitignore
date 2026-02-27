@@ -1,0 +1,9 @@
+# Virtual environment
+venv/
+
+# Data & indexes
+data/
+__pycache__/
+
+# Secrets
+.env
